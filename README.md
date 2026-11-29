@@ -767,6 +767,11 @@
   [[paper](https://arxiv.org/abs/2611.09041)]
   [[code](https://github.com/Dobot-Team/dobot_track)]
 
+- **LT-VLA/LTEVT:** Haowei Sun, Kaining Chen, Xutao Wen, Xinze Xie, Jinwu Hu, Jiaxi Chen, Mingkui Tan, Shutao Li.<br />
+  "Long-term Embodied Visual Tracking with Lightweight Vision-Language-Action Models." NeurIPS (2026).
+  [[paper](https://openreview.net/forum?id=GmEkGlTR7V)]
+  [[code]( )]
+
 - **USS:** Yuchen Xie, Xinyu Zhou, Kuangji Zuo, Yanshuo Lu, Fengrui Huang, Boyu Ma, Jianfei Yang.<br />
   "USS: Unified Spatial-Semantic Prompts for Embodied Visual Tracking with Latent Dynamics Learning." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2606.25880)]
@@ -1351,6 +1356,11 @@
   "Adaptive Continual Learning for Online Visual Object Tracking via Dynamic Grassmannian Appearance Modelling." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11363582)] 
   [[code](https://github.com/xiaoqing0825/DGTrack)]
+
+- **SGLATrackV2:** Chaocan Xue; Bineng Zhong; Yuanliang Xue; Qihua Liang; Haiying Xia; Shuxiang Song.<br />
+  "Learning Adaptive Two-Stream One-Stage Vision Transformers for Real-Time UAV Tracking." TPAMI (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11812706)] 
+  [[code](https://github.com/GXNU-ZhongLab/SGLATrack)]
 
 - **SRTrack:** Fansheng Zeng, Qihua Liang, Bineng Zhong, Chaocan Xue, Yufei Tan, Zhiyi Mo, Shuxiang Song.<br />
   "Learning Shallow-Robust Vision Transformers with Selective Distillation for Real-time UAV Tracking." TCSVT (2026).
