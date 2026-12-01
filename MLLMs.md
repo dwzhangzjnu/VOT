@@ -122,6 +122,11 @@
   [[paper](https://arxiv.org/abs/2610.18399)]
   [[code](https://github.com/EIT-NLP/Bifocal)]
 
+- **SA-MoD:** Bairui Li, Xinyu Wei, Xuyang Liu, Jinrui Zhang, Zhiyuan Qi, Zeqing Wang, Wentong Li, Lei Zhang.<br />
+  "Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.36226)]
+  [[code](https://github.com/PolyU-VCLab/SA-MoD)]
+
 - **DiLE:** Ben Kang, Junda Wang, Yuxuan Yuan, Hang Li, Yuhan Liu, Xin Chen, Wanting Geng, Tong Lin, Pei Fu, Dong Wang, Jian Luan, Huchuan Lu.<br />
   "DiLE: Discrimination-Aware Latent-Space Learning for Universal Multimodal Embeddings." arXiv (2026).
   [[paper](https://arxiv.org/abs/2611.25419)]
