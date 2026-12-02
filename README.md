@@ -671,6 +671,11 @@
   [[paper](https://arxiv.org/abs/2610.19931)]
   [[code]( )]
 
+- **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
+  "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.38094)]
+  [[code]( )]
+
 - **AS-SAM2:** Tao Lv, Shenrun Ding, Yuji Wang, Yue Li, Xiaohuan Lu, Youliang Tian.<br />
   "AS-SAM2: Adaptive Self-correction for Visual Tracking with SAM2." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11506610)]
@@ -700,6 +705,11 @@
   "QTrack: Query-Driven Reasoning for Multi-modal MOT." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2603.13759)]
   [[code](https://github.com/gaash-lab/QTrack)]
+
+- **SD-Track:** Minseon Park, Changwoo Jeon, Jian Kim, Inhong Paek, Jaeyun Shin, Jong Chul Ye.<br />
+  "SD-Track: Sparse-to-Dense Amodal Fusion for Question-Guided Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.40386)]
+  [[code](https://github.com/BananaBats/2026-ECCV-Grounded-VQA)]
 
 - **DRMOT:** Sijia Chen, Lijuan Ma, Yanqiu Yu, En Yu, Liman Liu, Wenbing Tao.<br />
   "DRMOT: A Dataset and Framework for RGBD Referring Multi-Object Tracking." ArXiv (2026).
@@ -761,6 +771,11 @@
   "CST-WM: A Causally Structured World Model for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2609.06302)]
   [[code](https://junyi2005.github.io/cst-wm/)]
+
+- **TrackWAM:** Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang.<br />
+  "TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.39292)]
+  [[code](https://zeying-gong.github.io/TrackWAM-Web/)]
 
 - **DobotTrack:** Shengjun Deng, Yinghan Zhang, Chengrui Wei, Liu Liang, Songyuan Liu, Pengkun Zheng, Yajun Zheng, Ying Zhang, Yuan Tian, Xi Li, Teng Wang.<br />
   "DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking." ArXiv (2026).
@@ -870,6 +885,11 @@
 - **ACTrack:** Wenrui Cai, Yuzhe Li, Qingjie Liu, Yunhong Wang.<br />
   "Models as Tools: An Agentic Coordination Framework for Unified Multimodal Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2608.00847)] 
+  [[code]( )]
+
+- **HiGRTrack:** Mingzhe Liu, Junkai Ding, Zhihao Chen, Yihan Ba, Yuk-Kit Hou, Junhan Sun, Weiyang Huang, Hang Guo, Tao Dai.<br />
+  "HiGRTrack: Hierarchical Gated Residual Collaboration for RGB-D-T Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.39786)] 
   [[code]( )]
 
 - **Fed-MAPTrack:** Xiangyu Liu, Yijie Shen, Yue Yin, Zhitong Yin, Yongqi Pan, Wentao Fan.<br />
@@ -984,6 +1004,11 @@
 - **LoopTrack:** Liang Peng, Chenxiao Li, Libo Zhang, Xingping Dong, Heng Fan.<br />
   "LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2609.33306)]
+  [[code]( )]
+
+- **WhereTrack:** Jiazheng Song, Rui Zhou, Ziqi Guo, Haining Zhang, Zhongqun Zhang.<br />
+  "Where to Search? Generative Search Center Prediction Enhancing Visual Object Tracking Under Fast Motion." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2611.38586)]
   [[code]( )]
 
 - **SiamGM:** Zixiao Wen, Zhen Yang, Jiawei Li, Xiantai Xiang, Guangyao Zhou, Yuxin Hu, Yuhan Liu.<br />
