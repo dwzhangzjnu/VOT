@@ -1662,6 +1662,11 @@
   [[paper](https://www.sciencedirect.com/science/article/pii/S0950705126009299)] 
   [[code](https://github.com/w515486391/PVMTrack)]
 
+- **ExTrack:** Jiwei Mo, Pengzhi Zhong, Shuiwang Li, Jiwei Hu.<br />
+  "Evolving historical prompt memory for day–night object tracking." KBS (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0950705126021349)] 
+  [[code](https://github.com/Gkk-Code/ExTrack)]
+
 - **SSTrack:** Sugang Ma, Zhen Wan, Bin Hu, Jinyu Zhang, Zhiqiang Hou, Xiangmo Zhao.<br />
   "SSTrack: Joint Scale-aware Temporal Prompts and Spatio-temporal Prior Transformer for Visual Object Tracking." KBS (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0950705126001139)] 
@@ -1715,6 +1720,11 @@
 - **SDTrack:** Tian Bai, Shirui Yang, Yang Wang, Guangtong Zhang.<br />
   "Selective Distillation of Language Tokens for Redundancy Suppression in Vision-Language Tracking." ESWA (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426011681)] 
+  [[code]( )]
+
+- **MIGT:** Liyue Yan, Leiyang Zhong, Dejin Zhang.<br />
+  "Motion-inconsistency-guided transformer framework for low-altitude UAV tracking." ESWA (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0957417426038832)] 
   [[code]( )]
 
 - **TPDFusion:** Yubo Fu, Xia Ye, Kai Lv, Yixin Wang.<br />
