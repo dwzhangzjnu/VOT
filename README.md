@@ -907,6 +907,11 @@
   [[paper](https://arxiv.org/abs/2603.14452)] 
   [[code]( )]
 
+- **LoRATv3:** Liting Lin, Zhipeng Zhang, Yuqing Huang, Yong Xu, Haibin Ling.<br />
+  "LoRATv3: Foveated Search and Low-Cost Relocation in Frame-Wise Causal Trackers." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.00520)] 
+  [[code](https://github.com/LitingLin/LoRATv3)]
+
 - **DTrack:** Yuqi Li, Yuedong Tan, Huiran Duan, Weilun Feng, Chuanguang Yang, Zhulin An, Zongwei Wu, Shiping Wen, Tingwen Huang, Yingli Tian.<br />
   "Towards Compact Unified Multimodal Tracking: Synergizing Knowledge Distillation with Structural Pruning." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2608.01488)] 
@@ -1272,6 +1277,11 @@
   [[paper](https://ieeexplore.ieee.org/document/11667128)] 
   [[code](https://github.com/YXYbit/SSTP)]
 
+- **DSMTrack:** Di Zhang; Kunpeng Yang; Dian Li; Xiongxiong Jing; Xin He; Huifang Ma.<br />
+  "DSMTrack: Decoupling Spectral Information with Bidirectional Mamba for Reliable Interaction in Hyperspectral Object Tracking." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11816277)] 
+  [[code](https://github.com/RSII-NWNU/DSMTrack)]
+
 - **HEATTrack:** Ling Yan; Xueyan Dong; Jian Yang; Qi Wang; Zhichao Meng; Zhong Wang.<br />
   "HEATTrack: History Evidence Injection and Target-Aware Prompting for Aerial Multispectral Single-Object Tracking." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11593902)] 
@@ -1316,6 +1326,11 @@
   "Visual object tracking via integrating images of visible, thermal, and depth modalities." TCSVT (2026).
   [[paper](https://ieeexplore.ieee.org/document/11494035)] 
   [[code](https://github.com/yan245836977/VDT1k)]
+
+- **USTrack:** Jiahao Wang; Zhenyu Ma; Xinyi Wang; Jingyu Wang.<br />
+  "Towards Unified yet Specialized Multimodal Visual Tracking via Mixture-of-Experts." TCSVT (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11829243)] 
+  [[code]( )]
 
 - **GPTrack:** Jingjing Li; Hanlin Qin; Yue Yu; Xupei Zhang; Juliu Li.<br />
   "GPTrack: Graph-Topological Priors and Physics-Aware Interaction for RGB-T Tracking." TCSVT (2026).
