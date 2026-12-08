@@ -76,6 +76,18 @@
 
 
 
+### AAAI 2027
+
+- **RGBT-TED/OTSID:** Shenghui Huang, Juanfeng Yang, Yuqi Wang, Lingwei Dang, Shuai Tang, Qingxin Xiao, Longkun Zou, Ke Chen, Qingyao Wu.<br />
+  "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.08791)] 
+  [[code]( )]
+
+- **APRTrack:** Xiao Wang, Xufeng Lou, Zikang Yan, Shiao Wang, Lan Chen, Si-Bao Chen, Zhicheng Zhao.<br />
+  "Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2606.26455)] 
+  [[code](https://github.com/Event-AHU/OpenEvTracking)]
+
 
 ### CVPR 2026
 
@@ -822,6 +834,11 @@
   [[paper](https://arxiv.org/abs/2611.27383)]
   [[code](https://libingyu01.github.io/PanoUAV-Track/)]
 
+- **Peekaboo:** Zile Guo, Enze Zhu, Zhan Chen, Kan Wei, Chang Tian, Xiaoxuan Liu, Lei Wang.<br />
+  "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.11224)]
+  [[code]( )]
+
 - **DeTrack:** Guyue Hu, Haoming Liu, Siyuan Song, Chenglong Li, Feng Chen, Jin Tang.<br />
   "DeTrack: A Benchmark and Altitude-Aware Dual World Model for Drone-embodied Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2605.17451)]
@@ -847,11 +864,16 @@
   [[paper](https://arxiv.org/abs/2603.14336)]
   [[code](https://uavbench.github.io/)]
 
+- **CatchAnything:** Jiawen Wen, Shuo Rong, Tianran Zhang, Shihao Wang, Penglei Sun, Wenxuan Song, Zhuoning Guo, Zhihao Wei, Henghua Zhang, Haoang Li, Xiaowen Chu.<br />
+  "CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.09833)]
+  [[code](https://jeffry-wen.github.io/CatchAnything/)]
+
 - **4DVLT:** Chaoyue Li, Boxue Yang, Shengyao Zhou, Haoyang Wu, Rui Qian, Linfeng Zhang.<br />
   "4DVLT: Dynamic Scene Understanding with Worldline-Centered Vision-Language Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2606.22631)]
   [[code](https://github.com/mikubaka88/4DVLT)]
-  
+
 - **MoMo-3DVLT:** Hongkai Wei, Rong Wang, Haixiang Hu, Shijie Sun, Xiangyu Song, Mingtao Feng.<br />
   "Monocular Multi-object 3D Visual Language Tracking." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11391514)] 
@@ -891,6 +913,11 @@
   "HiGRTrack: Hierarchical Gated Residual Collaboration for RGB-D-T Object Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.39786)] 
   [[code]( )]
+
+- **RDTnew:** Yanze Wang, Jinxu Huo, Jie Li, Mandong Hu.<br />
+  "Response-Guided Content Takeover for Multimodal Object Tracking under Abrupt Illumination Degradation." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.09727)] 
+  [[code](https://github.com/wangyanze123456/rdtnew)]
 
 - **Fed-MAPTrack:** Xiangyu Liu, Yijie Shen, Yue Yin, Zhitong Yin, Yongqi Pan, Wentao Fan.<br />
   "Fed-MAPTrack: Federated Modality-aware Prompt Tuning for RGB-X Tracking." ArXiv (2026).
@@ -936,11 +963,6 @@
   "TextBridge-Track: Hierarchical Spatio-temporal Alignment for RGBE Tracking via CLIP’s Textual Guidance." TIP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11672227)] 
   [[code](https://github.com/RiverUp/TextBridge-Track)]
-
-- **APRTrack:** Xiao Wang, Xufeng Lou, Zikang Yan, Lan Chen, Sibao Chen, Yaowei Wang, Yonghong Tian, Jin Tang.<br />
-  "Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking." ArXiv (2026).
-  [[paper](https://arxiv.org/abs/2606.26455)] 
-  [[code](https://github.com/Event-AHU/OpenEvTracking)]
   
 - **PSMTrack:** Shiao Wang, Xiao Wang, Duoqing Yang, Wenhao Zhang, Bo Jiang, Lin Zhu, Yonghong Tian, Bin Luo.<br />
   "Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking." ArXiv (2026).
@@ -2252,11 +2274,11 @@
   "eSkiTB: A Synthetic Event-based Dataset for Tracking Skiers." WACV (2026).
   [[paper](https://arxiv.org/abs/2601.06647)] 
   [[code](https://github.com/eventbasedvision/eSkiTB)]
-  
-- **MFDA:** Zhiheng Li, Weng Zhimin, Yuehuan Wang.<br />
-  "Multi-view Feature Discrepancy Attack for Single Object Tracking." ICASSP (2025).
-  [[paper](https://ieeexplore.ieee.org/abstract/document/10889698)] 
-  [[code]( )]
+
+- **EventTPT:** Wenhao Xia; Jiawen Zhu; Zihao Huang; Jinqing Qi; You He; Xu Jia.<br />
+  "Towards Survivability in Complex Motion Scenarios: RGB-Event Object Tracking via Historical Trajectory Prompting." ICRA (2025).
+  [[paper](https://ieeexplore.ieee.org/document/11127812)] 
+  [[code](https://github.com/xiawenhao2022/EventTPT)]
 
 - **CGTrack:** Weihong Li, Xiaoqiong Liu, Heng Fan, Libo Zhang.<br />
   "CGTrack: Cascade Gating Network with Hierarchical Feature Aggregation for UAV Tracking." ICRA (2025).
