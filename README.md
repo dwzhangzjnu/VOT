@@ -1219,6 +1219,11 @@
   [[paper](https://arxiv.org/abs/2606.29357)] 
   [[code](https://github.com/Event-AHU/Open_VLTrack)]
 
+- **VQATrack:** Lingling Yang, Liqiang Liu, Yanfang Fu, Anyuan Xie, Yujia Li, Ningchao Zhang.<br />
+  "VQATrack:Visual Question Answering Model-Driven Lightweight UAV Visual-Language Object Tracking." ArXiv (2026).
+  [[paper](https://www.researchsquare.com/article/rs-11561893/v1)] 
+  [[code](https://github.com/yll1214/VQATrack)]
+
 - **RrmTrack:** Guangtong Zhang, Yang Wang, Bineng Zhong, Yuhao Mu, Tian Bai.<br />
   "RWKV-Inspired Multi-modal Relation Modeling for Vision-Language Tracking." TMM (2026).
   [[paper](https://ieeexplore.ieee.org/document/11417442)] 
@@ -1318,6 +1323,11 @@
   "TMMSAM2: Tracker-Aided Multitemporal Memory SAM2 for Hyperspectral Object Tracking." TNNLS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11597947)] 
   [[code]( )]
+
+- **SparseMoE:** Long Gao; Songyuheng Gao; Yunhe Zhang; Gang He; Weiying Xie; Yunsong Li.<br />
+  "Sparse Spectral Mixture-of-Experts Learning for Hyperspectral Object Tracking." TIP (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11831108)] 
+  [[code](https://github.com/lgao001/SparseMoE)]
 
 - **HucrTrack:** Yuzeng Chen; Qiangqiang Yuan; Hong Xie; Xin Su; Yuqi Tang; Renxiang Guan, Li Liu, Xinwang Liu, Liangpei Zhang.<br />
   "Beyond Stepwise Modeling: Towards a Unified Contextual Reasoning Framework for Hyperspectral Video Object Tracking." TIP (2026).
@@ -1683,7 +1693,12 @@
   "MACTrack: Spatiotemporal Context Propagation with Motion Compensation for Anti-UAV Tracking." NEUNET (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0893608026001875)] 
   [[code]( )]
-  
+
+- **VisMotionTrack:** Guangrui Lv, Ke Chen, Guoyong Cai.<br />
+  "VisMotionTrack: A parameter-efficient prompt fine-tuning framework for infrared small UAV tracking via vision and motion history fusion." INFPHY (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S1350449526006845)] 
+  [[code](https://github.com/Ke-Chen-kyrie/vismotiontrack)]
+
 - **ODSTrack:** Zhiming Chen, Xue Wang, Xiaojiang Wu, Yunhua Wu, Bing Hua.<br />
   "Online Decision Switching for Anti-UAV Tracking based on Reinforcement Learning." AESCTE (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1270963826015750)] 
