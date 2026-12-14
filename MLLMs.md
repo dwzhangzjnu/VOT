@@ -142,6 +142,11 @@
   [[paper](https://arxiv.org/abs/2610.22356)]
   [[code](https://sumuru789.github.io/DK-VLM-website/)]
 
+- **FMLR:** Tianrun Xu, Qixun Wang, Yue Sun, Yuan Wang, Fengyun Rao, Jing Lyu, Yifan Sun, Jing Liu, Feng Chen.<br />
+  "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.07173)]
+  [[code](https://github.com/tinnel123666888/FMLR)]
+
 - **WeVisOne-VL:** Tianming Liang, Junyi Pan, Yuxi Li, Canmiao Fu, Zhipeng Huang, Chong Sun, Chen Li, Jing Lyu.<br />
   "WeVisOne-VL: Unified Visual Perception from Objects to Pixels." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.31329)]
@@ -151,6 +156,11 @@
   "Beyond Omni: A Unified MLLM for Embodied Sensory Understanding." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.26751)]
   [[code](https://github.com/Shiyun-x/Unisense)]
+
+- **VLMDriver-RAG:** Rui Zhao, Haofeng Hu, Zhenhai Gao, Jiaqiao Liu, Fei Gao.<br />
+  "VLMDriver-RAG: Retrieval-Augmented Vision-Language-Model for Autonomous Driving." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2605.08133)]
+  [[code](https://github.com/InfiniDrive/VLMDriver-RAG)]
 
 - **ProCAP:** Hiwa Azeez Abbas, Fatemeh Daneshfar, Moloud Abdar.<br />
   "ProCAP: Probabilistic Cross-Attentive Prompt Learning for Vision-Language Models." arXiv (2026).
