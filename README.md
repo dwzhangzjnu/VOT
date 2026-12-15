@@ -88,6 +88,11 @@
   [[paper](https://arxiv.org/abs/2606.26455)] 
   [[code](https://github.com/Event-AHU/OpenEvTracking)]
 
+- **SBSTrack:** Guotian Zeng, Yuqing Huang, Xin Li, Si Wu, Yong Xu.<br />
+  "Spatially Balanced Supervision via Quality-Aware Positive Selection for Visual Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.21353)] 
+  [[code](https://github.com/RelayZ/SBSTrack)]
+
 
 ### CVPR 2026
 
@@ -1011,6 +1016,11 @@
 - **SBMVTrack:** Pengzhi Zhong, Jiwei Mo, Haolun Li, Ge Zheng, Jingqi Wang, Xinyi Bo, Shuiwang Li.<br />
   "SBMVTrack: Spike-Budgeted Multi-View Learning for Energy-Efficient UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2609.25503)]
+  [[code]( )]
+
+- **UAVTrack-110k:** Menghao Hu, Shanheng Liu, Haowei Sun, Yufeng Wang, Shenghui Huang, Xiaoshan Yang, Ke Chen, Changsheng Xu, Ke Lu, Yaowei Wang.<br />
+  "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.20001)]
   [[code]( )]
 
 - **SATATrack:** Xiaozhen Qiao, Da Zhang, Yubin Guo, Junyu Gao, Zhiyuan Zhao, Xuelong Li.<br />
