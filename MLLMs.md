@@ -3,6 +3,16 @@
 
 ### 2027
 
+- **MissionBench:** Suman Navaratnarajah, Taehyoung Kim, Jona Ruthardt, Ishaan Bhimwal, Ryousuke Yamada, Yannik Blei, Wolfram Burgard, Yuki M Asano.<br />
+  "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2607.22014)]
+  [[code](https://gomtae.github.io/publications/missionbench)]
+
+- **Sensorimotor Agency Matching:** Shengyu Guo, Geshan Xu, Tongrui Ye, Jianbo Zhang, Chunyi Li.<br />
+  "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.24503)]
+  [[code](https://fflahm.github.io/vk-self-page/)]
+
 - **CatchUp:** Eunju Park, Uiwon Hwang.<br />
   "CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models." WACV (2027).
   [[paper](https://arxiv.org/abs/2610.23324)]
