@@ -1023,6 +1023,11 @@
   [[paper](https://arxiv.org/abs/2612.20001)]
   [[code]( )]
 
+- **CGA:** Binxin Luo, Haorui Zuo, Meihui Li, Naveed Akhtar.<br />
+  "Conditional Generative Alignment for Non-Aligned RGB-T Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.26086)]
+  [[code]( )]
+
 - **SATATrack:** Xiaozhen Qiao, Da Zhang, Yubin Guo, Junyu Gao, Zhiyuan Zhao, Xuelong Li.<br />
   "Semantic-Aware Temporal Adaptation for UAV Anti-UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2607.26511)]
@@ -1798,7 +1803,12 @@
   "Continuous state evolution with token purification for visual tracking." NEUCOM (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S0925231226017893)] 
   [[code](https://github.com/clbswdb/CSETrack)]
-  
+
+- **TSMoE:** Yao Chen, Ding Ma, Guancheng Jia, Yufei Zha, Peng Zhang.<br />
+  "TSMoE: A plug-and-play mixture-of-experts module for temporal state modeling in visual object tracking." IVC (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S0262885626004117)] 
+  [[code](https://github.com/Xiaochen918/TSMoE)]
+
 - **OcclusionVOT:** Kazımhan Peker, D. Turgay Altılar.<br />
   "Occlusion handling algorithms in visual object tracking: a survey." APIN (2026).
   [[paper](https://link.springer.com/article/10.1007/s10489-026-07345-4)] 
