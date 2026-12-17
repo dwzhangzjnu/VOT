@@ -94,6 +94,36 @@
   [[code](https://github.com/RelayZ/SBSTrack)]
 
 
+### ICLR 2027
+
+- **GeoVLT:** .<br />
+  "GeoVLT: Camera Geometry Conditioning for UAV Vision-Language Tracking." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=6ogkMG3XXb)]
+  [[code]( )]
+
+- **TrackEVT:** .<br />
+  "TrackEVT: Dual-State Target Maintenance for Embodied Visual Tracking." ICLR (2027).
+  [[paper](https://openreview.net/forum?id=2djDyYceEx)]
+  [[code]( )]
+
+- **SAM3RL:** Tomáš Čížek, Matej Straka, Illia Volkov, Matěj Kripner, Ervin Macić, Jiri Matas, Klara Janouskova, Martin Schmid.<br />
+  "SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2610.19931)]
+  [[code]( )]
+
+- **LoopTrack:** Liang Peng, Chenxiao Li, Libo Zhang, Xingping Dong, Heng Fan.<br />
+  "LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2609.33306)]
+  [[code]( )]
+
+- **FELT:** Xiao Wang, Xufeng Lou, Shiao Wang, Ju Huang, Lan Chen, Bo Jiang.<br />
+  "Long-Term Visual Object Tracking with Event Cameras: An Associative Memory Augmented Tracker and A Benchmark Dataset." ICLR (2027).
+  [[paper](https://arxiv.org/abs/2403.05839)] 
+  [[code](https://github.com/Event-AHU/FELT_SOT_Benchmark)]
+
+
+
+
 ### CVPR 2026
 
 - **UTPTrack:** Hao Wu, Xudong Wang, Jialiang Zhang, Junlong Tong, Xinghao Chen, Junyan Lin, Yunpu Ma, Xiaoyu Shen.<br />
@@ -683,11 +713,6 @@
   [[paper](https://arxiv.org/abs/2609.02471)]
   [[code](https://github.com/Multimedia-Analytics-Laboratory/PATT)]
 
-- **SAM3RL:** Tomáš Čížek, Matej Straka, Illia Volkov, Matěj Kripner, Ervin Macić, Jiri Matas, Klara Janouskova, Martin Schmid.<br />
-  "SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking." ArXiv (2026).
-  [[paper](https://arxiv.org/abs/2610.19931)]
-  [[code]( )]
-
 - **PARMA:** Yitong Wang, Haoyang Tang, Jiayi Jiang, Mohit Gupta, Hongyi Wang.<br />
   "PARMA: PARallel Memory Arbitration Policies for SAM-Based Visual Object Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.38094)]
@@ -1042,11 +1067,6 @@
   "Fully Spiking Neural Networks with Target Awareness for Energy-Efficient UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2603.27493)]
   [[code](https://anonymous.4open.science/r/STATrack/README.md)]
-
-- **LoopTrack:** Liang Peng, Chenxiao Li, Libo Zhang, Xingping Dong, Heng Fan.<br />
-  "LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking." ArXiv (2026).
-  [[paper](https://arxiv.org/abs/2609.33306)]
-  [[code]( )]
 
 - **WhereTrack:** Jiazheng Song, Rui Zhou, Ziqi Guo, Haining Zhang, Zhongqun Zhang.<br />
   "Where to Search? Generative Search Center Prediction Enhancing Visual Object Tracking Under Fast Motion." ArXiv (2026).
@@ -2632,11 +2652,6 @@
   "CRSOT: Cross-Resolution Object Tracking Using Unaligned Frame and Event Cameras." TMM (2025).
   [[paper](https://ieeexplore.ieee.org/document/11119086)] 
   [[code](https://github.com/Event-AHU/Cross_Resolution_SOT)]
-
-- **FELT:** Xiao Wang, Xufeng Lou, Shiao Wang, Ju Huang, Lan Chen, Bo Jiang.<br />
-  "Long-Term Visual Object Tracking with Event Cameras: An Associative Memory Augmented Tracker and A Benchmark Dataset." ArXiv (2025).
-  [[paper](https://arxiv.org/abs/2403.05839)] 
-  [[code](https://github.com/Event-AHU/FELT_SOT_Benchmark)]
 
 - **Mamba-FETrack V2:** Shiao Wang, Ju Huang, Qingchuan Ma, Jinfeng Gao, Chunyi Xu, Xiao Wang, Lan Chen, Bo Jiang.<br />
   "Mamba-FETrack V2: Revisiting State Space Model for Frame-Event based Visual Object Tracking." ArXiv (2025).
@@ -5549,7 +5564,7 @@
   
 - **Alpha-Refine:** Bin Yan, Xinyu Zhang, Dong Wang, Huchuan Lu, Xiaoyun Yang. <br />
   "Alpha-Refine: Boosting Tracking Performance by Precise Bounding Box Estimation." CVPR (2021).
-  [[paper](https://arxiv.org/pdf/1911.12836.pdf)]
+  [[paper](https://arxiv.org/abs/2012.06815)]
   [[code](https://github.com/MasterBin-IIAU/AlphaRefine)]
   
 - **LightTrack:** Bin Yan, Houwen Peng, Kan Wu, Dong Wang, Jianlong Fu, Huchuan Lu. <br />
