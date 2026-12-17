@@ -102,6 +102,11 @@
   [[paper](https://arxiv.org/abs/2602.09214)]
   [[code](https://cskyl.github.io/vlm-uqbench/)]
 
+- **AIM-CoT:** Xiping Li, Jianghong Ma.<br />
+  "AIM-CoT: Active Information-driven Multimodal Chain-of-Thought for Vision-Language Reasoning." ACL (2026).
+  [[paper](https://arxiv.org/abs/2509.25699)]
+  [[code](https://anonymous.4open.science/r/AIMCoT/README.md)]
+
 - **SAYO:** Siqu Ou, Tianrui Wan, Zhiyuan Zhao, Junyu Gao, Xuelong Li.<br />
   "Do MLLMs Really See It: Reinforcing Visual Attention in Multimodal LLMs." EMNLP (2026).
   [[paper](https://arxiv.org/abs/2602.08241)]
