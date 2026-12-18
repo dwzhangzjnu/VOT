@@ -673,6 +673,11 @@
   [[paper](https://arxiv.org/abs/2601.04798)]
   [[code]( )]
 
+- **MIKF-Track:** Chenqi Ding, Pengcheng Zhao, Pinle Qin, Rui Chai, Lei Li, Fengbin Yang, Guangtong Lu.<br />
+  "MIKF-Track: Multi-Innovation Kalman Enhanced Transformer for Anti-UAV Infrared Tracking." MMAsia (2026).
+  [[paper](https://dl.acm.org/doi/abs/10.1145/3862739.3863220)]
+  [[code]( )]
+
 - **HAM-SAM2:** Kanghua Pan, Guo Chen, Wei Zhu, Danhuai Zhao, Tong Lu.<br />
   "HAM-SAM2: Enhancing SAM2 for Visual Object Tracking with Adaptive Motion Modeling and Hierarchical Memory Bank." ICASSP (2026).
   [[paper](https://ieeexplore.ieee.org/document/11462733)]
