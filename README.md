@@ -88,6 +88,11 @@
   [[paper](https://arxiv.org/abs/2606.26455)] 
   [[code](https://github.com/Event-AHU/OpenEvTracking)]
 
+- **SMEPTrack:** Dailing Zhang, Xiaokun Feng, Shiyu Hu, Meiqi Wu, Xuchen Li, Jing Zhang, Kang Hao Cheong, Kaiqi Huang.<br />
+  "SMEPTrack: Structured Motion Embedding Prediction for Reliability-Aware Temporal Modeling in Visual Tracking." AAAI (2027).
+  [[paper]( )] 
+  [[code]( )]
+
 - **SBSTrack:** Guotian Zeng, Yuqing Huang, Xin Li, Si Wu, Yong Xu.<br />
   "Spatially Balanced Supervision via Quality-Aware Positive Selection for Visual Tracking." AAAI (2027).
   [[paper](https://arxiv.org/abs/2612.21353)] 
@@ -673,8 +678,13 @@
   [[paper](https://arxiv.org/abs/2601.04798)]
   [[code]( )]
 
+- **KTPTrack:** Yue Su, Lianjun Geng, Xiaoning Song.<br />
+  "KTPTrack: Unified Multimodal Object Tracking via Kinematic Trajectory Perception." ACM MMAsia (2026).
+  [[paper](https://dl.acm.org/doi/full/10.1145/3862739.3863271)]
+  [[code]( )]
+
 - **MIKF-Track:** Chenqi Ding, Pengcheng Zhao, Pinle Qin, Rui Chai, Lei Li, Fengbin Yang, Guangtong Lu.<br />
-  "MIKF-Track: Multi-Innovation Kalman Enhanced Transformer for Anti-UAV Infrared Tracking." MMAsia (2026).
+  "MIKF-Track: Multi-Innovation Kalman Enhanced Transformer for Anti-UAV Infrared Tracking." ACM MMAsia (2026).
   [[paper](https://dl.acm.org/doi/abs/10.1145/3862739.3863220)]
   [[code]( )]
 
@@ -2467,8 +2477,8 @@
   [[paper](https://arxiv.org/abs/2512.22624)] 
   [[code](https://github.com/HamadYA/SAM3_Tracking_Zoo)]
   
-- **SOIBench:** Yipei Wang, Shiyu Hu, Shukun Jia, Panxi Xu, Hongfei Ma, Yiping Ma, Jing Zhang, Xiaobo Lu, Xin Zhao.<br />
-  "SOI is the Root of All Evil: Quantifying and Breaking Similar Object Interference in Single Object Tracking." ArXiv (2025).
+- **SOIBench:** Yipei Wang, Shiyu Hu, Hongfei Ma, Yiping Ma, Jungong Han, Haibin Ling, Xin Zhao, Xu-Cheng Yin.<br />
+  "Benchmarking Fine-Grained Discriminative Text Guidance for Tracking under Similar-Object Interference." ArXiv (2025).
   [[paper](https://arxiv.org/abs/2508.09524)] 
   [[code]( )]
   
