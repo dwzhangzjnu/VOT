@@ -854,6 +854,11 @@
   [[paper](https://arxiv.org/abs/2604.02241)]
   [[code](https://github.com/Hub-Tian/UAV-Track_VLA)]
 
+- **EDT-Bench:** Jingyu Zhang, Dongdong Li, Yangliu Kuai, Yan Fan, Pengfei Zhu.<br />
+  "Embodied Drone Tracking in the Wild: Benchmark and Baseline." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.31889)]
+  [[code]( )]
+
 - **360UAV-ETrack/360UAV-TVLA:** Bingyu Li, Wu Du, Zhiyuan Zhao, Junyu Gao, Xuelong Li.<br />
   "Towards 360∘ Embodied UAV Tracking Without Turning." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.33934)]
@@ -1634,6 +1639,11 @@
   [[paper](https://ieeexplore.ieee.org/document/11477854)] 
   [[code](https://github.com/cui344119693/TAPTrack)]
 
+- **STPTrack:** Wangming Lan; Xin Jin; Wei Zhou; Chen Zhang; Bingbing Song; Qian Jiang.<br />
+  "STPTrack: Semantic–Thermal Prior-Guided Tracking for Tiny UAVs in Long-distance Infrared Scenes." TGRS (2026).
+  [[paper](https://ieeexplore.ieee.org/document/11849041)] 
+  [[code](https://github.com/jinxinhuo/STPTrack)]
+
 - **TSTrans:** Yitong Li, Chen Wu, Jia Shao.<br />
   "TSTrans: Temporal-Sequence-Driven Transformer for Single Object Tracking in Satellite Videos." TGRS (2026).
   [[paper](https://ieeexplore.ieee.org/document/11333927)] 
@@ -1723,6 +1733,10 @@
   "DSRTrack: Disturbance-Aware State Recovery and Volatility Regulation for RGB-T Tracking." INFFUS (2026).
   [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526006792)] 
   [[code](https://github.com/qixi-alt/DSRTrack)]
+
+- **DNSA:** Shenghui Huang, Shaomin Tang, Xinyi Li, Xu Qin, Binyuan Guo, Yuqi Wang, Ke Chen, Yuxin Deng, Qingyao Wu.<br />
+  "Dual Non-Stationarity-Aware Test-Time Fusion Adaptation for RGB-T Tracking." INFFUS (2026).
+  [[paper](https://www.sciencedirect.com/science/article/pii/S1566253526009619)]
 
 - **ICAttack:** Xinyu Xiang, Xuying Wu, Shengxiang Li, Qinglong Yan, Tong Zou, Hao Zhang, Jiayi Ma.<br />
   "Adversarial Perturbation for RGB-T Tracking via Intra-modal Excavation and Cross-modal Collusion." INFFUS (2026).
