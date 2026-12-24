@@ -88,6 +88,11 @@
   [[paper](https://arxiv.org/abs/2606.26455)] 
   [[code](https://github.com/Event-AHU/OpenEvTracking)]
 
+- **STS-CD:** Rui Yao, Qiuli Fan, Hancheng Zhu, Kunyang Sun, Xixi Li, Jiaqi Zhao, Yong Zhou.<br />
+  "STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking." AAAI (2027).
+  [[paper](https://arxiv.org/abs/2612.38222)] 
+  [[code](https://github.com/qqqq-lll/STS-CD)]
+
 - **SMEPTrack:** Dailing Zhang, Xiaokun Feng, Shiyu Hu, Meiqi Wu, Xuchen Li, Jing Zhang, Kang Hao Cheong, Kaiqi Huang.<br />
   "SMEPTrack: Structured Motion Embedding Prediction for Reliability-Aware Temporal Modeling in Visual Tracking." AAAI (2027).
   [[paper]( )] 
@@ -829,6 +834,11 @@
   [[paper](https://arxiv.org/abs/2609.06302)]
   [[code](https://junyi2005.github.io/cst-wm/)]
 
+- **LatentTrack:** Yuan Tang, Kaiwen Zhang, Chonglin Sun, Haibo Yang.<br />
+  "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.37273)]
+  [[code]( )]
+
 - **TrackWAM:** Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang.<br />
   "TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.39292)]
@@ -988,6 +998,11 @@
   "LoRATv3: Foveated Search and Low-Cost Relocation in Frame-Wise Causal Trackers." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.00520)] 
   [[code](https://github.com/LitingLin/LoRATv3)]
+
+- **QIRTrack:** Yuanxi Dong, Chujie Wang, Shenghua Fan, Xi Chen, Chu He.<br />
+  "QIRTrack: Quality-Identity Routing for Single Object Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.38290)] 
+  [[code](https://github.com/FreeneyDong/QIRTrack)]
 
 - **DTrack:** Yuqi Li, Yuedong Tan, Huiran Duan, Weilun Feng, Chuanguang Yang, Zhulin An, Zongwei Wu, Shiping Wen, Tingwen Huang, Yingli Tian.<br />
   "Towards Compact Unified Multimodal Tracking: Synergizing Knowledge Distillation with Structural Pruning." ArXiv (2026).
