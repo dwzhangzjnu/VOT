@@ -673,6 +673,21 @@
   [[paper](https://arxiv.org/abs/2611.02512)]
   [[code]( )]
 
+- **TSDA-Track:** Fereshteh Aghaee Meibodi, Amir Mehdi Soufi Enayati, Shadi Alijani, Homayoun Najjaran.<br />
+  "TSDA-Track: Template-Search Domain Adaptation via Feature Alignment for Cross-Modal Object Tracking." WACV (2027).
+  [[paper](https://openaccess.thecvf.com/content/WACV2027W/RWS/html/Meibodi_TSDA-Track_Template-Search_Domain_Adaptation_via_Feature_Alignment_for_Cross-Modal_Object_WACVW_2027_paper.html)]
+  [[code]( )]
+
+- **MCDM-Track:** Shengjun Yang, Jiayao Zheng, Yongqiang Bai.<br />
+  "Motion-Calibrated Dynamic Token Memory for UAV Tracking." WACV (2027).
+  [[paper](https://openaccess.thecvf.com/content/WACV2027/html/Yang_Motion-Calibrated_Dynamic_Token_Memory_for_UAV_Tracking_WACV_2027_paper.html)]
+  [[code]( )]
+
+- **TextTrack:** Ahmed Elgazwy, Omar Abdelaziz, Mahmoud Soliman, Mohamed S. Shehata.<br />
+  "What Does a Caption Add to a Visual Tracker? A Controlled Study of Generated Language in One-Stream Tracking." WACV (2027).
+  [[paper](https://openaccess.thecvf.com/content/WACV2027W/MAVU/html/Elgazwy_What_Does_a_Caption_Add_to_a_Visual_Tracker_A_WACVW_2027_paper.html)]
+  [[code]( )]
+
 - **MSRTrack:** Tong Shen, Di Wang, José M. F. Moura.<br />
   "MSRTrack: LLM-Powered Object Tracking with Motion and Semantic Reasoning." WACV (2026).
   [[paper](https://openaccess.thecvf.com/content/WACV2026/html/Shen_MSRTrack_LLM-Powered_Object_Tracking_with_Motion_and_Semantic_Reasoning_WACV_2026_paper.html)]
@@ -833,6 +848,11 @@
   "CST-WM: A Causally Structured World Model for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2609.06302)]
   [[code](https://junyi2005.github.io/cst-wm/)]
+
+- **UniTWM:** Jianan Zhang, Yitian Chen, Andrew Xu, Hailong Wang, Yanan Zhang, Wei Jia, Erkang Cheng.<br />
+  "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.40159)]
+  [[code](https://zjnhfut.github.io/unitwm/)]
 
 - **LatentTrack:** Yuan Tang, Kaiwen Zhang, Chonglin Sun, Haibo Yang.<br />
   "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking." ArXiv (2026).
