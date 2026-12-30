@@ -152,6 +152,11 @@
   [[paper](https://arxiv.org/abs/2608.00574)]
   [[code](https://github.com/ZiangWu-77/ReBA)]
 
+- **MoIIE:** Dianyi Wang, Siyuan Wang, Zejun Li, Yikun Wang, Yitong Li, Duyu Tang, Xiaoyu Shen, Xuanjing Huang, Zhongyu Wei.<br />
+  "MoIIE: Mixture of Intra- and Inter-Modality Experts for Large Vision Language Models." arXiv (2026).
+  [[paper](https://arxiv.org/abs/2508.09779)]
+  [[code](https://github.com/AlenjandroWang/MoIIE)]
+
 - **DK-VLM:** Han Su, Meng Tian, Tianyu Huang, Mingyu Gao, Lennox Wei, Dongxu Li, Jianhua Han, Hang Xu, Xiaohe Wu, Wangmeng Zuo.<br />
   "DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models." arXiv (2026).
   [[paper](https://arxiv.org/abs/2610.22356)]
