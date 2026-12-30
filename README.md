@@ -1274,6 +1274,11 @@
   [[paper](https://www.sciencedirect.com/science/article/pii/S0306457326003663)] 
   [[code](https://github.com/XXXXX/RELTrack)]
 
+- **Mamba-FETrack V2:** Shiao Wang, Ju Huang, Qingchuan Ma, Jinfeng Gao, Chunyi Xu, Xiao Wang, Lan Chen, Bo Jiang.<br />
+  "Mamba-FETrack V2: Revisiting State Space Model for Frame-Event based Visual Object Tracking." NN (2026).
+  [[paper](https://www.sciencedirect.com/science/article/abs/pii/S0893608026012785)] 
+  [[code](https://github.com/Event-AHU/Mamba_FETrack)]
+
 - **MambaTrack:** Muyu Li, Jinlin You, Mingxin Liu, Shengming Li, Xudong Zhao.<br />
   "Adaptive Multimodal Fusion of RGB and Event Streams via Gated State Transitions for Object Tracking." INFFUS (2026).
   [[arXiv](https://arxiv.org/abs/2604.13426)]
@@ -2731,11 +2736,6 @@
   "CRSOT: Cross-Resolution Object Tracking Using Unaligned Frame and Event Cameras." TMM (2025).
   [[paper](https://ieeexplore.ieee.org/document/11119086)] 
   [[code](https://github.com/Event-AHU/Cross_Resolution_SOT)]
-
-- **Mamba-FETrack V2:** Shiao Wang, Ju Huang, Qingchuan Ma, Jinfeng Gao, Chunyi Xu, Xiao Wang, Lan Chen, Bo Jiang.<br />
-  "Mamba-FETrack V2: Revisiting State Space Model for Frame-Event based Visual Object Tracking." ArXiv (2025).
-  [[paper](https://arxiv.org/abs/2506.23783)] 
-  [[code](https://github.com/Event-AHU/Mamba_FETrack)]
 
 - **ISTASTrack:** Siying Liu, Zikai Wang, Hanle Zheng, Yifan Hu, Xilin Wang, Qingkai Yang, Jibin Wu, Hao Guo, Lei Deng.<br />
   "ISTASTrack: Bridging ANN and SNN via ISTA Adapter for RGB-Event Tracking." ArXiv (2025).
