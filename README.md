@@ -894,6 +894,11 @@
   [[paper](https://arxiv.org/abs/2611.33934)]
   [[code](https://libingyu01.github.io/360UAV-ETrack_360UAV-TVLA/)]
 
+- **AeroEVA:** Tianyi Gao, Danielle Beaulieu, Chih-Chuan Hsu, Brian Wei, Xiaohan Zhang, Srikumar Sastry, Nathan Jacobs.<br />
+  "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44292)]
+  [[code](https://humblegamer.github.io/aeroeva/)]
+
 - **MCWM:** Jiahao Zhang, Xuan Yao, Junyu Gao, Changsheng Xu.<br />
   "Motion Conditioned World Modeling for Embodied Visual Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2611.32900)]
@@ -983,6 +988,11 @@
   "End-to-End Self-Supervised RGB-T Tracking without Modality Misleading." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2609.37162)]
   [[code](https://github.com/LiShenglana/ESMTrack)]
+
+- **CRAFT:** Xin Chen, Qiucheng Yu, Jiao Xu, Dong Wang, Huchuan Lu, Kede Ma.<br />
+  "CRAFT: Coding Agents for Visual Tracking Controller Design." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.41826)] 
+  [[code]( )]
 
 - **ACTrack:** Wenrui Cai, Yuzhe Li, Qingjie Liu, Yunhong Wang.<br />
   "Models as Tools: An Agentic Coordination Framework for Unified Multimodal Visual Tracking." ArXiv (2026).
@@ -1102,6 +1112,11 @@
   "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking." ArXiv (2026).
   [[paper](https://arxiv.org/abs/2612.20001)]
   [[code]( )]
+
+- **U3-RGBT:** Chunhui Zhang, Zhilong Zhang, Chengwei Li, Xiaoyang Lin, Jiajun Zhu, Dawei Lu, Yong Wang, Hongqi Fan.<br />
+  "Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark." ArXiv (2026).
+  [[paper](https://arxiv.org/abs/2612.44408)]
+  [[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)]
 
 - **CGA:** Binxin Luo, Haorui Zuo, Meihui Li, Naveed Akhtar.<br />
   "Conditional Generative Alignment for Non-Aligned RGB-T Tracking." ArXiv (2026).
